@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invited Games | Junior Country Club Leagues</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              club: {
+                green: '#064e3b',
+                dark: '#022c22',
+                gold: '#d97706',
+                cream: '#fdfbf7',
+                gray: '#a8a29e'
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Playfair Display', 'serif']
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      .text-shadow { text-shadow: 0 2px 4px rgba(0,0,0,0.3); }
+      .hero-pattern {
+        background-image: radial-gradient(#d97706 1px, transparent 1px);
+        background-size: 30px 30px;
+        opacity: 0.05;
+      }
+    </style>
+  </head>
+  <body class="bg-club-cream text-slate-800 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
